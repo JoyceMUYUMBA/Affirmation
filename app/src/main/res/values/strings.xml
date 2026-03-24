@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Affirmation</string>
+
+    <!-- Canada -->
+    <string name="country_canada_name">Canada</string>
+    <string name="country_canada_capital">Ottawa</string>
+    <string name="country_canada_code">CA</string>
+
+    <!-- Brésil -->
+    <string name="country_bresil_name">Brésil</string>
+    <string name="country_bresil_capital">Brasília</string>
+    <string name="country_bresil_code">BR</string>
+
+    <!-- Chine -->
+    <string name="country_chine_name">Chine</string>
+    <string name="country_chine_capital">Pékin</string>
+    <string name="country_chine_code">CN</string>
+
+    <!-- Égypte -->
+    <string name="country_egypte_name">Égypte</string>
+    <string name="country_egypte_capital">Le Caire</string>
+    <string name="country_egypte_code">EG</string>
+
+    <!-- Grèce -->
+    <string name="country_grece_name">Grèce</string>
+    <string name="country_grece_capital">Athènes</string>
+    <string name="country_grece_code">GR</string>
+
+    <!-- Italie -->
+    <string name="country_italie_name">Italie</string>
+    <string name="country_italie_capital">Rome</string>
+    <string name="country_italie_code">IT</string>
+
+    <!-- Japon -->
+    <string name="country_japon_name">Japon</string>
+    <string name="country_japon_capital">Tokyo</string>
+    <string name="country_japon_code">JP</string>
+
+    <!-- Ukraine -->
+    <string name="country_ukraine_name">Ukraine</string>
+    <string name="country_ukraine_capital">Kiev</string>
+    <string name="country_ukraine_code">UA</string>
+
+    <!-- Madagascar -->
+    <string name="country_madagascar_name">Madagascar</string>
+    <string name="country_madagascar_capital">Antananarivo</string>
+    <string name="country_madagascar_code">MG</string>
+
+    <!-- Argentine -->
+    <string name="country_argentine_name">Argentine</string>
+    <string name="country_argentine_capital">Buenos Aires</string>
+    <string name="country_argentine_code">AR</string>
+</resources>
